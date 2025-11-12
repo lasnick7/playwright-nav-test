@@ -1,5 +1,6 @@
 // @ts-check
 import { test, expect } from '@playwright/test';
+// Ссылка на гитхаб: https://github.com/lasnick7/playwright-nav-test
 
 test.describe('Navigation tests', () => {
   test.beforeEach(async ({ page }) => {
